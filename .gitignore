@@ -1,0 +1,15 @@
+.DS_Store
+work/
+outputs/
+
+# Local source and intermediate image files
+assets/images/food.png
+assets/images/food-2.png
+assets/images/food-3.png
+assets/images/interior.png
+assets/images/interior-2.png
+assets/images/interior-3.png
+assets/images/*-enhanced-collage.png
+assets/images/food-enhanced.png
+assets/images/food-2-enhanced.png
+assets/images/food-3-enhanced.png
